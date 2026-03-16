@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFE91E63"
+    android:alpha="0.95">
+
+    <TextView
+        android:id="@+id/tv_lock_message"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:text="亲爱的，该APP已被我锁定，晚点再来吧~"
+        android:textSize="24sp"
+        android:textColor="#FFFFFF"
+        android:gravity="center"
+        android:padding="20dp"/>
+
+    <Button
+        android:id="@+id/btn_unlock"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_lock_message"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="30dp"
+        android:text="强制解锁"
+        android:textColor="#E91E63"
+        android:background="#FFFFFF"
+        android:paddingHorizontal="30dp"
+        android:paddingVertical="10dp"
+        android:radius="20dp"/>
+
+</RelativeLayout>

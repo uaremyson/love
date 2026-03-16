@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Love</string>
+    <string name="accessibility_service_description">Love App 无障碍服务，用于监控应用使用情况和实现应用锁定功能</string>
+</resources>
